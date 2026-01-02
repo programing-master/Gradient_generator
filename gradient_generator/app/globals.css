@@ -3,8 +3,7 @@
 html
  {
   background: linear-gradient(to right, rgba(86, 86, 173,.5), rgb(66, 23, 168));
-  width: 100vw;
-  margin: 2% 0;
+  width: 100%;
   min-height: 100vh;
   display: flex;
   justify-content: center;
