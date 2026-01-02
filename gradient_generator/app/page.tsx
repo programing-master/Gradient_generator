@@ -29,7 +29,7 @@ export default function Home() {
   };
 
   return (
-    <div className="shadow shadow-xl bg-gray-300/20 w-100 min-h-40 rounded shadow flex flex-col gap-4 items-center">
+    <div className="shadow p-4 shadow-xl mx-auto bg-gray-300/20 w-full md:w-[70%] min-h-40 rounded flex flex-col gap-4 items-center">
       <h2 className="text-white p-2">Gradient Generator</h2>
       <section
         style={{
@@ -40,11 +40,11 @@ export default function Home() {
               ? `radial-gradient(${radialShape} at ${radialPosition}, ${firstColor}, ${secondColor})`
               : `radial-gradient(${radialShape} ${radialSize} at ${radialPosition}, ${firstColor}, ${secondColor})`,
         }}
-        className="w-94 border border-gray-400 h-40"
+        className="w-[90%] border border-gray-400 h-40"
       ></section>
       <div className="flex flex-wrap gap-2">
         {[
-          { value: "linear", label: "Lineal"},
+          { value: "linear", label: "Lineal" },
           { value: "radial", label: "Radial" },
         ].map((type) => (
           <label key={type.value} className="flex items-center">
@@ -166,7 +166,7 @@ export default function Home() {
         <button
           type="submit"
           onClick={handleGenerate}
-          className="mt-10 hover:ring-1 border rounded p-2 border-white w-90"
+          className="mt-10 hover:ring-1 border rounded p-2 border-white w-[90%]"
         >
           Generate Gradient
         </button>
