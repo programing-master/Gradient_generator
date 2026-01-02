@@ -36,9 +36,8 @@ export default function Home() {
           background:
             gradientType === "linear"
               ? `linear-gradient(${direction}, ${firstColor}, ${secondColor})`
-              : gradientType === "radial"
-              ? `radial-gradient(${radialShape} at ${radialPosition}, ${firstColor}, ${secondColor})`
-              : `radial-gradient(${radialShape} ${radialSize} at ${radialPosition}, ${firstColor}, ${secondColor})`,
+              : 
+               `radial-gradient(${radialShape} at ${radialPosition}, ${firstColor}, ${secondColor})`
         }}
         className="w-[90%] border border-gray-400 h-40"
       ></section>
