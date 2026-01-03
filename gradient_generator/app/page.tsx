@@ -25,19 +25,18 @@ export default function Home() {
   const handleCopyCSS = (e: React.FormEvent) => {
     e.preventDefault();
     navigator.clipboard.writeText(cssCode);
-    alert("¡Código CSS copiado!");
+    alert("¡Copied!");
   };
 
   return (
     <div className="shadow p-4 shadow-xl mx-auto bg-gray-300/20 w-full md:w-[70%] min-h-40 rounded flex flex-col gap-4 items-center">
-      <h2 className="text-white p-2">Gradient Generator</h2>
+      <h2 className="text-white p-2 font-bold text-lg">Gradient Generator</h2>
       <section
         style={{
           background:
             gradientType === "linear"
               ? `linear-gradient(${direction}, ${firstColor}, ${secondColor})`
-              : 
-               `radial-gradient(${radialShape} at ${radialPosition}, ${firstColor}, ${secondColor})`
+              : `radial-gradient(${radialShape} at ${radialPosition}, ${firstColor}, ${secondColor})`,
         }}
         className="w-[90%] border border-gray-400 h-40"
       ></section>
@@ -65,7 +64,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {gradientType === "linear" && (
               <div>
-                <label className="block text-white mb-2">Dirección:</label>
+                <label className="block text-white mb-2">Direction: </label>
                 <select
                   value={direction}
                   onChange={(e) => setDirection(e.target.value)}
